@@ -1,0 +1,73 @@
+/* styles.css - simples */
+:root {
+    --bg: #0f172a;
+    --panel: #111827;
+    --text: #e5e7eb;
+    --muted: #9ca3af;
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.chat {
+    width: 100%;
+    max-width: 600px;
+    padding: 16px;
+}
+
+h1 {
+    margin: 0 0 12px 0;
+    font-size: 18px
+}
+
+#messages {
+    list-style: none;
+    padding: 12px;
+    background: var(--panel);
+    border-radius: 10px;
+    max-height: 60vh;
+    overflow: auto;
+    margin: 0 0 8px 0
+}
+
+#messages li {
+    padding: 8px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.03);
+    margin-bottom: 6px
+}
+
+form {
+    display: flex;
+    gap: 8px
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #1f2937;
+    background: #0b1220;
+    color: var(--text)
+}
+
+button {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 0;
+    background: #2563eb;
+    color: white;
+    cursor: pointer
+}
